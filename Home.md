@@ -1,0 +1,3 @@
+Welcome to the free-wenesday-free wiki!
+
+Hey everyone! I'm super excited to share with you a project I've been working on for a while: free-wenesday-free. It's a simple but powerful tool that lets you schedule your free time on Wednesdays and sync it with your calendar and social media. You can also invite your friends to join you for some fun activities, or browse through a list of suggestions based on your interests and location. Whether you want to relax, learn something new, or explore the world, free-wenesday-free will help you make the most of your midweek break. Check it out on GitHub and let me know what you think!
